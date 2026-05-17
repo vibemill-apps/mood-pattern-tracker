@@ -112,3 +112,4 @@ export const roughDayStats = {
   avgEnergy: 2.4,
   entriesCount: 5,
 };
+// idk
